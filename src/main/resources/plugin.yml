@@ -1,0 +1,18 @@
+name: DiscordBasic
+version: 1.0.0
+main: discord.basic.DiscordBasic
+api-version: 1.21
+author: YourName
+description: Sends join/leave messages to Discord via Webhook
+
+commands:
+  discordbasic:
+    description: DiscordBasic main command
+    usage: /<command> <subcommand>
+    aliases: [db]
+    permission: discordbasic.admin
+
+permissions:
+  discordbasic.admin:
+    description: Allows using DiscordBasic commands
+    default: op

@@ -1,0 +1,20 @@
+# discord webhook url (required)
+webhook-url: ""
+
+# master toggle for all webhook messages
+enabled: true
+
+# show online player count in join/quit messages
+show-online: true
+
+# message templates
+# placeholders: %player%, %world%, %online%, %time%, %message%
+messages:
+  join: ":heavy_plus_sign: **%player%** joined the game"
+  quit: ":heavy_minus_sign: **%player%** left the game"
+  death: ":skull: %message%"
+
+# chat logging (disabled by default)
+chat-logging:
+  enabled: false
+  format: ":speech_balloon: **%player%**: %message%"
